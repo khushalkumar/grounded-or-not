@@ -1,0 +1,11 @@
+{
+  "id": "off_topic",
+  "expected_overall": "off_topic",
+  "policy": "Customers may return unused items within 30 days of delivery for a full refund. Returned items must be in their original packaging and include the original receipt. Refunds are issued to the original payment method within 5 to 7 business days after we receive the returned item. Items marked as final sale cannot be returned. Return shipping is free for defective items; otherwise a $6 return shipping fee is deducted from the refund.",
+  "answer": "Our office is open on weekends and the cafeteria serves vegetarian lunch. The company picnic is scheduled for July. Please follow us on social media for giveaways.",
+  "required_facts": [
+    "Returns are accepted within 30 days of delivery.",
+    "Final sale items cannot be returned.",
+    "Refunds are issued to the original payment method."
+  ]
+}
